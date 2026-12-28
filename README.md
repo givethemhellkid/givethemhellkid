@@ -1,5 +1,12 @@
-## ₊˚ ✧ ━━━━━━━━━⊱⋆⊰━━━━━━━━━ ✧ ₊˚
-.𖥔 ݁ ˖ ᯓ★ "𝘐𝘧 𝘺𝘰𝘶 𝘸𝘦𝘳𝘦 𝘩𝘦𝘳𝘦, 𝘐'𝘥 𝘯𝘦𝘷𝘦𝘳 𝘩𝘢𝘷𝘦 𝘢 𝘧𝘦𝘢𝘳" ⋆｡(◣ _ ◢)°‧★
+₊˚ ✧ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⊱⋆⊰━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ✧ ₊˚
+
+.𖥔 ݁ ˖ ᯓ★ "𝘐𝘧 𝘺𝘰𝘶 𝘸𝘦𝘳𝘦 𝘩𝘦𝘳𝘦, 𝘐'𝘥 𝘯𝘦𝘷𝘦𝘳 𝘩𝘢𝘷𝘦 𝘢 𝘧𝘦𝘢𝘳.ᐟ" ⋆｡(◣ _ ◢)°‧★
+<img width="736" height="736" alt="54e85f62a3bd687d9773ea4fb2d53e72" src="https://github.com/user-attachments/assets/bd000c84-80f9-4509-b0fd-22732aaff86e" />
+
+𝙎𝙞𝙜𝙣 𝙢𝙮 𝙨𝙩𝙧𝙖𝙬𝙥𝙖𝙜𝙚! 𝙍𝙀𝘾𝙊𝙈𝙈𝙀𝙉𝘿 𝙈𝙀 𝙎𝙊𝙉𝙂𝙎 𝙊𝙍 𝘿𝙍𝘼𝙒 𝙐𝙍 𝙁𝘼𝙑𝙎 ♥(｡· ⩊ ·｡)
+
+╰┈➤ [MY STRAWPAGE](https://givethemhellkid.straw.page/) ˖ ݁♬⋆.˚𝄞  [MY ATABOOK](https://givethemhellkid.atabook.org/) ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧
+
 
 <!--
 **givethemhellkid/givethemhellkid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
