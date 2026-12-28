@@ -1,4 +1,5 @@
-## Hi there 👋
+## ₊˚ ✧ ━━━━━━━━━⊱⋆⊰━━━━━━━━━ ✧ ₊˚
+.𖥔 ݁ ˖ ᯓ★ "𝘐𝘧 𝘺𝘰𝘶 𝘸𝘦𝘳𝘦 𝘩𝘦𝘳𝘦, 𝘐'𝘥 𝘯𝘦𝘷𝘦𝘳 𝘩𝘢𝘷𝘦 𝘢 𝘧𝘦𝘢𝘳" ⋆｡(◣ _ ◢)°‧★
 
 <!--
 **givethemhellkid/givethemhellkid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
