@@ -8,6 +8,8 @@
 
 ╰┈➤ [MY STRAWPAGE](https://givethemhellkid.straw.page/) ˖ ݁♬⋆.˚𝄞  [MY ATABOOK](https://givethemhellkid.atabook.org/) ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧
 
+𝐈 𝐥𝐨𝐯𝐞 𝐝𝐫𝐚𝐰𝐢𝐧𝐠 𝐭𝐢𝐧𝐲 𝐚𝐥𝐢𝐞𝐧𝐬 𝐨𝐧 𝐩𝐩𝐥𝐬 𝐬𝐭𝐫𝐚𝐰𝐩 𝐬𝐨 𝐢𝐟 𝐲𝐨𝐮 𝐬𝐞𝐞 𝐨𝐧𝐞 𝐢𝐭 𝐦𝐢𝐠𝐡𝐭 𝐛𝐞 𝐟𝐫𝐨𝐦 𝐦𝐞! 👽🛸
+
 ![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=givethemhellkid)
 
 ₊˚ ✧ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⊱⋆⊰━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ✧ ₊˚
