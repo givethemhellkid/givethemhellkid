@@ -8,9 +8,10 @@
 
 ╰┈➤ [MY STRAWPAGE](https://givethemhellkid.straw.page/) ˖ ݁♬⋆.˚𝄞  [MY ATABOOK](https://givethemhellkid.atabook.org/) ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧
 
+![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=givethemhellkid)
+
 ₊˚ ✧ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⊱⋆⊰━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ✧ ₊˚
 
-![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=givethemhellkid)
 
 
 
