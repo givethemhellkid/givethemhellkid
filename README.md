@@ -7,6 +7,8 @@
 
 ╰┈➤ [MY STRAWPAGE](https://givethemhellkid.straw.page/) ˖ ݁♬⋆.˚𝄞  [MY ATABOOK](https://givethemhellkid.atabook.org/) ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧
 
+₊˚ ✧ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⊱⋆⊰━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ✧ ₊˚
+
 
 <!--
 **givethemhellkid/givethemhellkid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
